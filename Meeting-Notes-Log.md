@@ -41,3 +41,11 @@ Joyce Zhu
 > Work to do in the coming week: Working on the case flows of the storyboard (working on the mockups and storyboard part with Yingxin).
 
 > Things blocking me: None
+
+Songguo Li
+> Work done last week:  watched a few Youtube videos on OO design which may help our OO analysis part, and have the UML 
+skeleton completed.
+
+>Work to do in the coming week:  Modify functionality in each class in order to deliver better OO design.
+
+>Things blocking me: None
