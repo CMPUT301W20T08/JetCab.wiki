@@ -1,7 +1,7 @@
 # Welcome to the JetCab wiki!
 ## Team Members:
-* xxx - PapaMazi
 * Charles Ai - Marasy8
+* Muhammad Mazhar Hussain - PapaMazi
 * xxx - ckhurana1612
 * xxx - lisongguo33 
 * Joyce Zhu - Joooooooyce
