@@ -1,5 +1,5 @@
 # Welcome to the JetCab wiki!
-## Team Members: (add your name before the dash)
+## Team Members:
 * xxx - PapaMazi
 * Charles Ai - Marasy8
 * xxx - ckhurana1612
