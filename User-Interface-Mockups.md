@@ -9,3 +9,6 @@
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/8.png|alt=8]]
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/9.png|width=350px]]
 ## Story Board Use Case Flows
+[[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/mockup_case_flow/case_flow_1.png|alt=case_flow_1]]
+[[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/mockup_case_flow/case_flow_2.png|alt=case_flow_2]]
+[[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/mockup_case_flow/case_flow_3.png|alt=case_flow_3]]
