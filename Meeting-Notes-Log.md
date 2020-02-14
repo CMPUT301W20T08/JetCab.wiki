@@ -1,7 +1,5 @@
 ### 13 Feb 2020:
 
-(add what we discussed with the TA here)
-
 Charles Ai
 
 > Work done last week: none
