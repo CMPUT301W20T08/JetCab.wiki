@@ -32,6 +32,14 @@ Yingxin Xue
 
 > Work done last week: none
 
-> Work to do in the coming week: Working on User Interface mockups and storyboard sequences with yunqin (checking missing mockups and writing storyboard screen descriptions).
+> Work to do in the coming week: Working on User Interface mockups and storyboard sequences with Joyce (checking missing mockups and writing storyboard screen descriptions).
+
+> Things blocking me: None
+
+Joyce Zhu
+
+> Work done last week: Starting to do the interface mockups, and almost finished.
+
+> Work to do in the coming week: Finishing the case flows of the storyboard (working on the mockups and storyboard part with Yingxin).
 
 > Things blocking me: None
