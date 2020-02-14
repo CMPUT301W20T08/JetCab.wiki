@@ -1,6 +1,6 @@
 # Welcome to the JetCab wiki!
 ## Team Members: (check if any wrong names)
-* Charles Ai - Marasy8
+* Zhao Min (Charles) Ai - marasy8
 * Muhammad Mazhar Hussain - PapaMazi
 * Chirag Khurana - ckhurana1612
 * Songguo Li - lisongguo33 
