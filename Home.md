@@ -1,9 +1,9 @@
 # Welcome to the JetCab wiki!
-## Team Members:
+## Team Members: (check if any wrong names)
 * Charles Ai - Marasy8
-* xxx - lisongguo33 
 * Muhammad Mazhar Hussain - PapaMazi
 * Chirag Khurana - ckhurana1612
+* Songguo Li - lisongguo33 
 * Yingxin Xue - YingxinXue
 * Joyce Zhu - Joooooooyce
 ## Project Part 2 Deliverables
