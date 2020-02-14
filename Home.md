@@ -7,4 +7,7 @@
 * Yingxin Xue - YingxinXue
 * Joyce Zhu - Joooooooyce
 ## Project Part 2 Deliverables
-* [User Interface Mockups](User-Interface-Mockups)
+* [Product Backlog]
+* [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups)
+* [Object-Oriented Analysis](UML-Diagram)
+* [Glossary and Information Sources](Glossary)
