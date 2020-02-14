@@ -1,1 +1,1 @@
-import the diagram here
+![UML Part2](https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/UMLPart2/UML_Part2.png)
