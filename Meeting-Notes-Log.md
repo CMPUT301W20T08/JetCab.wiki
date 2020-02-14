@@ -12,7 +12,7 @@ Muhammad Mazhar Hussain
 
 > Work Done Last Week: Started researching on potential resources that may be useful in the coming weeks. 
 
-> Work to do Next Week: Work on the glossary and backlog with Charles. 
+> Work to do Next Week: Work on the glossary and backlog with Charles. Keep eye out for any potential resources that we can use on the glossary
 
 > Things blocking me: None
 
