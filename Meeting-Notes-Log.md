@@ -27,3 +27,11 @@ Chirag Khurana
   and refined it, modified functionalities).will help Songguo design the UML classes.
 
 > Things blocking me: None
+
+Yingxin Xue
+
+> Work done last week: none
+
+> Work to do in the coming week: Working on User Interface mockups and storyboard sequences with yunqin (checking missing mockups and writing storyboard screen descriptions).
+
+> Things blocking me: None
