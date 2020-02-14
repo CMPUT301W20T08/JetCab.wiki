@@ -38,7 +38,7 @@ Yingxin Xue
 
 Joyce Zhu
 
-> Work done last week: Starting to do the interface mockups, and almost finished.
+> Work done last week: Starting to design the interface mockups, and almost finished.
 
 > Work to do in the coming week: Working on the case flows of the storyboard (working on the mockups and storyboard part with Yingxin).
 
