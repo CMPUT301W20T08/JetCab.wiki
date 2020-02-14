@@ -7,4 +7,4 @@
 * Joyce Zhu - Joooooooyce
 * xxx - YingxinXue
 ## Project Part 2 Deliverables
-* [User Interface Mockup](User Interface Mockups)
+* [Internal Link Title](User Interface Mockups)
