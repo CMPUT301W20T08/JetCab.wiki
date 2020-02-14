@@ -10,4 +10,4 @@
 * [Product Backlog](https://github.com/CMPUT301W20T08/JetCab/projects/1)
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups)
 * [Object-Oriented Analysis](UML-Diagram)
-* [Glossary and Information Sources](Glossary)
+* Glossary and Information Sources
