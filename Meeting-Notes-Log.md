@@ -40,6 +40,6 @@ Joyce Zhu
 
 > Work done last week: Starting to do the interface mockups, and almost finished.
 
-> Work to do in the coming week: Finishing the case flows of the storyboard (working on the mockups and storyboard part with Yingxin).
+> Work to do in the coming week: Working the case flows of the storyboard (working on the mockups and storyboard part with Yingxin).
 
 > Things blocking me: None
