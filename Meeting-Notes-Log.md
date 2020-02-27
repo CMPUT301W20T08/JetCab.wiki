@@ -49,3 +49,5 @@ skeleton completed.
 >Work to do in the coming week:  Modify functionality in each class in order to deliver better OO design.
 
 >Things blocking me: None
+
+### 27 Feb 2020:
