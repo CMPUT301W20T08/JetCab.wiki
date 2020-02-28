@@ -51,6 +51,9 @@ skeleton completed.
 >Things blocking me: None
 
 ### 27 Feb 2020:
+
+Chirag Khurana
+
 > Work done last week: revised UML.
 
 > Work to do in coming week: Will work on two user stories and and will try to fix the OO design.
