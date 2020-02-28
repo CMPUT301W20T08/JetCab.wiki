@@ -60,3 +60,11 @@ Chirag Khurana
 
 >Things blocking me: None
 
+Charles Ai
+
+> Work done last week: revised the rationale, suggested for our group to meet more often
+
+> Work to do in the coming week: decide on around two user stories and then complete those, additional details will be provided next meeting 
+
+
+
