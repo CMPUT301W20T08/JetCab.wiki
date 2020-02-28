@@ -68,5 +68,13 @@ Charles Ai
 
 > Things blocking me: nothing 301 related 
 
+Yingxin Xue
+
+>work done last week: doing the login, sign up, main menu, profile parts of our project
+
+>work to do in the coming week: finish the sign up and profile parts
+
+>Things blocking me: none
+
 
 
