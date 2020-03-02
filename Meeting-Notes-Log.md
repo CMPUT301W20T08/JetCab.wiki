@@ -70,11 +70,18 @@ Charles Ai
 
 Yingxin Xue
 
->work done last week: doing the login, sign up, main menu, profile parts of our project
+> Work done last week: doing the login, sign up, main menu, profile parts of our project
 
->work to do in the coming week: finish the sign up and profile parts
+> Work to do in the coming week: finish the sign up and profile parts
 
->Things blocking me: none
+> Things blocking me: none
 
+Joyce Zhu
+
+> Work done last week: doing some researches related to the project
+
+> Work to do in the coming week: at least finishing one of requirements of project
+
+> Things blocking me: None
 
 
