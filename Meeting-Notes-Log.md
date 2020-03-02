@@ -80,7 +80,7 @@ Joyce Zhu
 
 > Work done last week: doing some researches related to the project
 
-> Work to do in the coming week: at least finishing one of requirements of project
+> Work to do in the coming week: at least finishing the code of one requirement of project
 
 > Things blocking me: None
 
