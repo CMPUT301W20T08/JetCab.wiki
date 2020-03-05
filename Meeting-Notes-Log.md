@@ -84,4 +84,9 @@ Joyce Zhu
 
 > Things blocking me: None
 
+Muhammad Mazhar Hussian
+> Work done last week: revised rationale, updated glossary with more resources
 
+> Work to do in the coming week: work on the user stories assigned to me
+
+> Things blocking me: None
