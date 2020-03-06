@@ -90,3 +90,14 @@ Muhammad Mazhar Hussian
 > Work to do in the coming week: work on the user stories assigned to me
 
 > Things blocking me: None
+
+### March 5, 2020
+
+Chirag Khurana
+> Work done last week: Started working on US 1.3.1 request.
+
+> Work to do in the coming week: Will finish the assigned user stories.
+
+> Things blocking me: None
+
+
