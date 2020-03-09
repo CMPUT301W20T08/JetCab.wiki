@@ -29,10 +29,6 @@
 * [Uber Rides](https://www.uber.com/ca/en/ride/)
 * [Lyft Rides](https://www.lyft.com/rider)
 
-## Firebase:
-jetcabapp@gmail.com
-
-Project ID: jetcab-50df7
 
 ## License:
 
