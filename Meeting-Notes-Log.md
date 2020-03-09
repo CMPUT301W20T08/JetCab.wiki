@@ -100,4 +100,9 @@ Chirag Khurana
 
 > Things blocking me: None
 
+Yingxin Xue
+> Work done last week: Finish the login, sign up, main menu, profile parts
 
+> Work to do in the coming week: Write some tests
+
+> Things blocking me: None
