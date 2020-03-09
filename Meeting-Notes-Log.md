@@ -106,3 +106,10 @@ Yingxin Xue
 > Work to do in the coming week: Write some tests
 
 > Things blocking me: None
+
+Charles Ai
+> Work done last week: Started working on US 01.08.01 
+
+> Work to do in the coming week: Finish US 01.08.01 and US 01.04.01
+
+> Things blocking me: None
