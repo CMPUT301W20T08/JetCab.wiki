@@ -20,7 +20,7 @@
 
 **QR-Bucks**: Payment system for app. Drivers scan Rider's QR code as payment
 
-**Fare Estimate**: Total cost of the ride based on estimated time and distance. Rider can pay more than the estimate and is shown while requesting a ride. 
+**Fair Fare**: Total estimated cost of the ride based on estimated time and distance. Rider can pay more than the estimate and is shown while requesting a ride. 
 
 ********
 ## Resources:
