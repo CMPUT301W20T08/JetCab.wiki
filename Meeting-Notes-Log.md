@@ -147,3 +147,11 @@ Joyce Zhu
 > Work to do in the coming week: starting do some research on next part of project
 
 > Things blocking me: None
+
+Yingxin Xue
+
+> Work done last week: Working on the parts that I assigned and write tests
+
+> Work to do in the coming week: start doing parts left
+
+> Things blocking me: None
