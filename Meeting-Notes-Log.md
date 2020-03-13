@@ -122,6 +122,14 @@ Muhammad Mazhar Hussain:
 
 >Things blocking me: None
 
+Joyce Zhu:
+
+> Work done last week: Start working on the requirements that I assigned
+
+> Work to do in the coming week: Working on the map and Geocoder stuff, and finishing the test of the requirements that I assigned
+
+> Things blocking me: None
+
 ### March 12, 2020
 
 Muhammad Mazhar Hussain
@@ -129,5 +137,13 @@ Muhammad Mazhar Hussain
 > Work done last week: (finihs later)
 
 > Work to do in the coming week: Make sure we have a version of our app we can demo, continue working on user stories.
+
+> Things blocking me: None
+
+Joyce Zhu
+
+> Work done last week: Continue doing the parts that I assigned
+
+> Work to do in the coming week: starting do some research on next part of project
 
 > Things blocking me: None
