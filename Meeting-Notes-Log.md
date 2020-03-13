@@ -113,3 +113,21 @@ Charles Ai
 > Work to do in the coming week: Finish US 01.08.01 and US 01.04.01
 
 > Things blocking me: None
+
+Muhammad Mazhar Hussain: 
+
+> Work done last week: Started work on user stories assigned to me
+
+> Work to do in the coming week: Finish stories and prepare deliverables for project part 3
+
+>Things blocking me: None
+
+### March 12, 2020
+
+Muhammad Mazhar Hussain
+
+> Work done last week: (finihs later)
+
+> Work to do in the coming week: Make sure we have a version of our app we can demo, continue working on user stories.
+
+> Things blocking me: None
