@@ -134,7 +134,7 @@ Joyce Zhu:
 
 Muhammad Mazhar Hussain
 
-> Work done last week: started working on US 01.06.01
+> Work done last week: started working on assigned work, US 01.06.01, product backlog 
 
 > Work to do in the coming week: Make sure we have a version of our app we can demo, continue working on user stories.
 
