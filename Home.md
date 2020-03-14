@@ -13,4 +13,4 @@
 * [Glossary and Information Sources](Glossary)
 * [Meeting Notes](Meeting-Notes-Log)
 ## Project Part 3 Deliverables
-* [UI Mockups and StoryBoard](https://github.com/CMPUT301W20T08/JetCab/wiki/UI-Mockups-for-Part-3)
+* [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups)
