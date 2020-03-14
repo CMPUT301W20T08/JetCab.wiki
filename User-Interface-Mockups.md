@@ -4,7 +4,7 @@
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/3.png|alt=3]]
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/4.png|alt=4]]
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/5.png|alt=5]]
-[[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/6.png|alt=6]]
+[[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/part3%20storyboard/3.png|alt=6]]
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/7.png|alt=7]]
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/8.png|alt=8]]
 [[https://github.com/CMPUT301W20T08/JetCab/blob/master/doc/uploaded_images/storyboard_descr/9.png|width=350px]]
