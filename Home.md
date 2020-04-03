@@ -15,3 +15,5 @@
 ## Project Part 3 Deliverables
 * [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups)
 * [Current Structure for Testing](https://github.com/CMPUT301W20T08/JetCab/tree/master/app/src)
+## Project Part 4 Deliverables
+* [User Interface Mockups and Storyboard Sequences](User-Interface-Mockups)
