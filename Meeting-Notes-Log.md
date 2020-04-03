@@ -155,3 +155,11 @@ Yingxin Xue
 > Work to do in the coming week: start doing parts left
 
 > Things blocking me: None
+
+Charles Ai
+
+> Work done last week: continued working on parts from before
+
+> Work to do in the coming week: start newly assigned user stories
+
+> Things blocking me: None
